@@ -3,6 +3,7 @@
 **Course**: Big Data Processing and Applications  
 **Institution**: ECE Paris  
 **Date**: December 2025
+**Authors**: Nicolas LAINE, Quentin RICHARD, Barnabe NATUREL
 
 ## Project Overview
 
