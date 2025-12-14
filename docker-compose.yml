@@ -1,0 +1,27 @@
+# Big Data Processing Project - Docker Compose Configuration
+# IMDB Analysis with PySpark and Structured Streaming
+
+services:
+  spark-jupyter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: imdb-spark-jupyter
+    ports:
+      - "8888:8888"      # Jupyter Notebook
+      - "4040:4040"      # Spark UI (when running jobs)
+    volumes:
+      # Mount project directories
+      - ./notebooks:/home/jovyan/work/notebooks
+      - ./Datasets:/home/jovyan/work/Datasets:ro
+      - ./src:/home/jovyan/work/src
+      - ./output:/home/jovyan/work/output
+    environment:
+      - JUPYTER_ENABLE_LAB=yes
+      - SPARK_DRIVER_MEMORY=4g
+      - SPARK_EXECUTOR_MEMORY=4g
+    # Keep container running
+    stdin_open: true
+    tty: true
+
+

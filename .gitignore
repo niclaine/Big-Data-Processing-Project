@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Output files (can be regenerated)
+output/stream_input/*.json
+output/metrics/
+output/alerts/
+
+# Large dataset files (download separately)
+# Uncomment if you don't want to track datasets
+Datasets/*.tsv
+
+# Docker
+.docker/
+
+# Logs
+*.log
+logs/
+
+# Files to ignore
+/Corpus/
+
+
